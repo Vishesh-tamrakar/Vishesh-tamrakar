@@ -1,7 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Vishesh Tamrakar</h1>
 
 <p align="center">
-  <img src="Gemini_Generated_Gif.gif" alt="Pixel art developer coding at a desktop setup by a window" width="650" />
+  <img src="Gemini_Generated_Gif.gif" alt="Pixel art developer coding at a desktop setup by a window" width="750" />
 </p>
 
 ## 📌 About Me
