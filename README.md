@@ -1,7 +1,8 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Vishesh Tamrakar</h1>
 
-<!-- Replace the src below with ./assets/banner.gif once you upload your new GIF to this repo -->
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img src="Gemini_Generated_Gif.gif" alt="Pixel art developer coding at a desktop setup by a window" width="100%" />
+</p>
 
 ## 📌 About Me
 - 🎓 **M.S. by Research in Data Science & AI** at **IIIT Bangalore** & Research Scholar at the **ScaDS.ai Lab**.
