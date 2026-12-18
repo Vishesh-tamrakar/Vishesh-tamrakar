@@ -1,12 +1,12 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Vishesh Tamrakar</h1>
 
+<!-- Replace the src below with ./assets/banner.gif once you upload your new GIF to this repo -->
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - 🎓 **M.S. by Research in Data Science & AI** at **IIIT Bangalore** & Research Scholar at the **ScaDS.ai Lab**.
 - ⚡ Researching **distributed stream processing**, event-time semantics, spanning events, and adaptive watermarking protocols using **Apache Flink** and **Apache Kafka**.
 - 🛠️ Building **cloud-native microservices, MLOps/DevOps pipelines, and scalable data systems** with Python, Java, FastAPI, gRPC, Docker, and Kubernetes.
-- 📄 Upcoming oral presentation at **ACM SAC '27** (*SPADE: Span-Aware Adaptive Watermarking for Drop-Sensitive Stream Processing*).
 - 🔭 Currently open to **SDE/SWE** and **AI/ML** internship opportunities.
 
 ---
@@ -19,69 +19,62 @@
 
 ---
 
-## 🚀 Featured Projects
-- **🛡️ FraudGuard MLOps/DevOps Platform** — `FastAPI` `scikit-learn` `Docker` `Kubernetes` `Jenkins` `Vault` `ELK`  
-  Production fraud detection service (`0.9520 ROC-AUC` on 590K rows, `12ms` latency) with a 7-stage Jenkins CI/CD pipeline, HashiCorp Vault, `89%` pytest coverage, Ansible deployment, and HPA scaling under 200 concurrent Locust users.
-- **🚗 Last Mile Cloud-Native Ride-Sharing Platform** — `Python` `gRPC` `FastAPI` `Docker` `Kubernetes`  
-  8-microservice architecture featuring bidirectional gRPC streaming for real-time proximity matching, thread-safe seat allocation, `~7s` self-healing pod recovery, and Kubernetes HPA auto-scaling (`1 → 5` replicas).
-- **📡 Telecom Stream Processing Benchmark** — `Apache Flink` `Apache Spark` `PostgreSQL` `C`  
-  Benchmarked interval-based telecom queries up to `100K events/sec`, quantifying Flink's `1.2–1.8s` latency (`<2%` bi-signal overhead) against Spark and PostgreSQL.
-- **🔄 Multi-Pipeline ETL Framework** — `Python` `Apache Pig` `Hive` `MapReduce` `MongoDB` `PostgreSQL`  
-  Loaded `3.46M` NASA logs via 4 swappable backends into 6 PostgreSQL tables, achieving `~37s` single-pass runtime via in-memory MapReduce.
-- **👁️ Eyeball-Based Cursor Movement** — `Python` `OpenCV` `MediaPipe` `Dlib`  
-  Hands-free HCI vision pipeline mapping iris landmarks to real-time cursor coordinates with adaptive pupil calibration and EAR blink-click detection.
+## 🚀 Featured Repositories
+<!-- Update the URLs below with your exact repository names -->
+- **🌊 [SPADE](https://github.com/vishesh-tamrakar/SPADE)** — `Java` `Python` `Apache Flink` `Apache Kafka`  
+  Span-aware adaptive watermarking framework for drop-sensitive distributed stream processing, combining RMSD delay estimation, ADWIN drift detection, and safety gates.
+- **🛡️ [FraudGuard MLOps/DevOps Platform](https://github.com/vishesh-tamrakar/FraudGuard)** — `FastAPI` `scikit-learn` `Docker` `Kubernetes` `Jenkins` `Vault` `ELK`  
+  Production fraud detection service (`0.9520 ROC-AUC` on 590K rows, `12ms` latency) with a 7-stage Jenkins CI/CD pipeline, HashiCorp Vault AppRole, `89%` pytest coverage, Ansible deployment, and HPA scaling under 200 concurrent Locust users.
+- **🔄 [Multi-Pipeline ETL Framework](https://github.com/vishesh-tamrakar/Multi-Pipeline-ETL)** — `Python` `Apache Pig` `Apache Hive` `MapReduce` `MongoDB` `PostgreSQL`  
+  Modular ETL pipeline loading `3.46M` NASA logs via 4 swappable backends into 6 PostgreSQL tables, achieving `~37s` single-pass runtime via in-memory MapReduce.
 
 ---
 
 ## 🛠️ Languages & Tools
 
-> ### Programming Languages
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="48" height="48" style="margin: 4px;" />
-</p>
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-> ### Stream Processing, Big Data & Databases
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg" alt="Hadoop" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-</p>
+**Stream Processing, Big Data & Databases**  
+![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=flat-square&logo=apacheflink&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black)
+![Apache Pig](https://img.shields.io/badge/Apache%20Pig-F49AC1?style=flat-square&logo=apache&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-> ### AI / ML & Computer Vision
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" alt="Keras" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 4px;" />
-</p>
+**AI / ML & Computer Vision**  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-> ### Backend, APIs & Testing
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-original.svg" alt="gRPC" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="pytest" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
-</p>
+**Backend, APIs & Testing**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Locust](https://img.shields.io/badge/Locust-00A86B?style=flat-square&logo=python&logoColor=white)
 
-> ### Cloud, DevOps & Infrastructure
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="Ansible" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="ELK Stack" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-</p>
+**Cloud, DevOps & Infrastructure**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![HashiCorp Vault](https://img.shields.io/badge/Vault-000000?style=flat-square&logo=vault&logoColor=white)
+![ELK Stack](https://img.shields.io/badge/ELK%20Stack-005571?style=flat-square&logo=elasticstack&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -103,7 +96,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://www.linkedin.com/in/vishesh-tamrakar" target="_blank">
+  <a href="https://www.linkedin.com/in/vishesh-tamrakar-2258511bb/" target="_blank">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/>
   </a>
   <a href="mailto:28vishesh@gmail.com" target="_blank">
