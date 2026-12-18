@@ -105,4 +105,4 @@
   </a>
 </p>
 
-<p align="center"><sub>vishesh-tamrakar · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Stats widgets via <a href="https://www.gitskins.com">GitSkins</a> · Layout inspired by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a></sub></p>
